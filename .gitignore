@@ -38,5 +38,5 @@ yarn-error.log*
 .env.*
 !.env.example
 
-# VScode
+# VS Code
 .vscode/
